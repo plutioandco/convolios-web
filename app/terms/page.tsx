@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/terms" },
 };
 
-const UPDATED = "25 September 2026";
+const UPDATED = "23 December 2026";
 
 export default function TermsPage() {
   return (
@@ -30,7 +30,7 @@ export default function TermsPage() {
 
       <h2>2. Your account</h2>
       <ul>
-        <li>You must be at least 16 and able to agree to these terms.</li>
+        <li>You must be 18 or older and able to agree to these terms.</li>
         <li>Keep your sign-in secure. You are responsible for activity under your account.</li>
         <li>Only connect accounts you own or are authorised to use.</li>
       </ul>

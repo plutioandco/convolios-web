@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-const UPDATED = "23 October 2026";
+const UPDATED = "23 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -233,7 +233,7 @@ export default function PrivacyPage() {
       </ul>
 
       <h2>10. Children</h2>
-      <p>Convolios is not intended for anyone under 16, and we do not knowingly collect their data.</p>
+      <p>Convolios is for adults. It isn’t intended for anyone under 18, and we don’t knowingly collect their data.</p>
 
       <h2>11. Changes</h2>
       <p>
